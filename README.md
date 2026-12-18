@@ -54,6 +54,7 @@ I learn by building. Whatever I pick up ends up inside something that actually r
 **Right now**
 
 - 🛰️ Team leader of **Falconyx** — finalists at **IgnitX by Hutch 2026** with [StaySignal](https://github.com/projectswyaneth/staysignal)
+- 📡 Built **N4 Sentinel** — a live AI monitor for 5G-core PFCP attacks running on two Raspberry Pis ([ngn-5g-ai-monitoring](https://github.com/projectswyaneth/ngn-5g-ai-monitoring))
 - 📚 Studying Supervised Machine Learning (Stanford / DeepLearning.AI) and industrial **PLC automation** (CGTT Rathmalana)
 - 🌙 Just finished a hybrid classical + deep-learning [low-light image denoiser](https://github.com/projectswyaneth/low-light-image-denoising) for **Mora SP Cup 2026**
 - 🤝 Keen to connect with engineers and researchers, and to contribute to substantive engineering work
@@ -63,6 +64,26 @@ I learn by building. Whatever I pick up ends up inside something that actually r
 ## 🚀 Featured projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### 📡 [N4 Sentinel — AI-Driven 5G Network Monitoring](https://github.com/projectswyaneth/ngn-5g-ai-monitoring)
+**EE3363 Next Generation Networks · Live PFCP attack detection on two Raspberry Pis**
+
+The 5G core's control plane (SMF) commands its user plane (UPF) over the **N4 interface** using **PFCP** — a protocol with no per-message authentication. A rogue SMF can flood the core, delete real users' sessions, or silently drop and duplicate their traffic, and to a firewall it all looks like ordinary UDP.
+
+![F1](https://img.shields.io/badge/XGBoost-0.867_macro_F1-1D4ED8?labelColor=0A1428)
+![Edge](https://img.shields.io/badge/edge-1.46_ms%2Fflow_%C2%B7_0%25_loss-1D4ED8?labelColor=0A1428)
+![Unknown](https://img.shields.io/badge/unknown_attack-caught_at_120%C3%97-F2B705?labelColor=0A1428)
+
+Two models run at the edge on a Raspberry Pi beside the UPF: **XGBoost** for known attacks and an **autoencoder** that caught a brand-new, self-generated attack at **120× its anomaly threshold**. A local **LLM + RAG** assistant explains every alert in plain English, and an **ESP32** panel drives five LED tubes — one per 5G link — turning the N4 tube red the moment an attack lands.
+
+**Python · XGBoost · Autoencoder · scapy · Raspberry Pi · ESP32 · MQTT · Ollama + RAG**
+
+[Repository](https://github.com/projectswyaneth/ngn-5g-ai-monitoring)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
