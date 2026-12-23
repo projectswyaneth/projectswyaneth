@@ -65,7 +65,7 @@ I learn by building. Whatever I pick up ends up inside something that actually r
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📡 [N4 Sentinel — AI-Driven 5G Network Monitoring](https://github.com/projectswyaneth/ngn-5g-ai-monitoring)
 **EE3363 Next Generation Networks · Live PFCP attack detection on two Raspberry Pis**
@@ -81,6 +81,24 @@ Two models run at the edge on a Raspberry Pi beside the UPF: **XGBoost** for kno
 **Python · XGBoost · Autoencoder · scapy · Raspberry Pi · ESP32 · MQTT · Ollama + RAG**
 
 [Repository](https://github.com/projectswyaneth/ngn-5g-ai-monitoring)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔬 [ChipDebug Agent — AI Debug Triage for Verilog](https://github.com/projectswyaneth/chipdebug-agent)
+**Verilog UART · cocotb regression · ML, RAG and LLM agents**
+
+When a chip test fails, an engineer reads logs and waveforms to find out why. This does a small version of that job: it takes a failing **Verilog** design and answers which bug, which file, and what the evidence is.
+
+![Bugs](https://img.shields.io/badge/held--out_bugs-11%2F12_identified-1D4ED8?labelColor=0A1428)
+![Unseen](https://img.shields.io/badge/unseen_variants-93%25_accuracy-1D4ED8?labelColor=0A1428)
+![Regression](https://img.shields.io/badge/regression-10_tests_%C2%B7_13_designs-F2B705?labelColor=0A1428)
+
+A UART is broken in 12 ways and the test suite catches all 12. Logs and waveforms become 69 measured facts, and the best 3 of 10 models vote on the bug. The honest result: **the ML ensemble beat the LLM agents** — RAG lifted a local 4B model from 4/12 to 7/12, but the full agent stayed at 4/12.
+
+**Verilog · SystemVerilog · Python · cocotb · Icarus · Verilator · Yosys · scikit-learn · Ollama + RAG**
+
+[▶ Live demo: guess the bug](https://projectswyaneth.github.io/chipdebug-agent/) · [Repository](https://github.com/projectswyaneth/chipdebug-agent)
 
 </td>
 </tr>
